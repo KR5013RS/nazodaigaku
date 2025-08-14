@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>国際関西京田辺学院大学</title>
+  <meta name="description" content="国際関西京田辺学院大学 公式サイト（仮）。学部情報、教員一覧、沿革をご紹介します。">
+  <style>
+    :root{
+      --bg:#ffffff;
+      --fg:#0f172a;
+      --muted:#475569;
+      --accent:#111827;
+      --line:#e5e7eb;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;line-height:1.75}
+    a{color:inherit;text-decoration:none}
+    header{
+      border-bottom:1px solid var(--line);
+      position:sticky;top:0;background:rgba(255,255,255,.9);backdrop-filter:saturate(180%) blur(8px);z-index:10
+    }
+    .container{max-width:1080px;margin:0 auto;padding:0 20px}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .nav h1{font-size:18px;margin:0;font-weight:700;letter-spacing:.02em}
+    .hero{
+      display:grid;grid-template-columns:1fr;gap:24px;
+      padding:36px 0 24px;border-bottom:1px solid var(--line);
+    }
+    .hero .logo{max-width:240px}
+    .hero h2{font-size:28px;margin:0 0 8px}
+    .hero p{margin:4px 0;color:var(--muted)}
+    @media(min-width:840px){
+      .hero{grid-template-columns:280px 1fr;align-items:center;padding:56px 0}
+      .hero h2{font-size:36px}
+    }
+    .pillline{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;letter-spacing:.1em}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0 0}
+    .stat{padding:12px 14px;border:1px solid var(--line);border-radius:10px}
+    .stat b{display:block;font-size:22px}
+    section{padding:36px 0;border-bottom:1px solid var(--line)}
+    section h3{margin:0 0 16px;font-size:22px}
+    .grid{display:grid;grid-template-columns:1fr;gap:12px}
+    @media(min-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}
+    .card{border:1px solid var(--line);border-radius:12px;padding:16px}
+    ul{margin:0;padding-left:20px}
+    .foot{padding:28px 0;color:var(--muted);font-size:14px}
+    .badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 10px;margin:4px 6px 0 0;font-size:14px}
+    .dept{margin:0 0 12px}
+    .small{color:var(--muted);font-size:14px}
+    .timeline{border-left:2px solid var(--line);padding-left:14px;margin-left:6px}
+    .timeline li{margin:8px 0}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <h1>国際関西京田辺学院大学</h1>
+    <nav>
+      <a href="#about">概要</a>　
+      <a href="#faculties">学部・学科</a>　
+      <a href="#staff">教員</a>　
+      <a href="#history">沿革</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero" id="about">
+    <img class="logo" src="assets/logo.jpeg" alt="学校ロゴ">
+    <div>
+      <div class="pillline">ーーーーーーーーーーーーーー</div>
+      <h2>ー国際関西京田辺学院大学ー</h2>
+      <p>ー未来を羽ばたけー</p>
+      <div class="pillline">ーーーーーーーーーーーーーー</div>
+
+      <div class="stats">
+        <div class="stat"><span class="small">偏差値数</span><b>42</b></div>
+        <div class="stat"><span class="small">キャンパス数</span><b>1</b></div>
+        <div class="stat"><span class="small">学部数</span><b>3部</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faculties">
+    <h3>学部・学科</h3>
+    <div class="card">
+      <p class="dept"><b>部名：</b>国際ｺﾐｭﾆﾃｨｹｰｼｮﾝ部・科学部・国際観光部</p>
+      <p class="dept"><b>学部偏差値数：</b>国際ｺﾐｭﾆﾃｨｹｰｼｮﾝ部 51・科学部 36・国際観光部 36</p>
+      <p class="dept"><b>学部学科数：</b>国際ｺﾐｭﾆﾃｨｹｰｼｮﾝ部 1学科・科学部 2学科・国際観光部 1学科</p>
+      <div class="grid">
+        <div class="card">
+          <b>国際ｺﾐｭﾆﾃｨｹｰｼｮﾝ部 学科</b>
+          <ul>
+            <li>国際言語学科（定員 110名）</li>
+          </ul>
+        </div>
+        <div class="card">
+          <b>科学部 学科</b>
+          <ul>
+            <li>地上生物学科（定員 50名）</li>
+            <li>海洋生物学科（定員 60名）</li>
+          </ul>
+        </div>
+        <div class="card">
+          <b>国際観光部 学科</b>
+          <ul>
+            <li>世界観光学科（定員 120名）</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="staff">
+    <h3>教員一覧</h3>
+    <div class="grid">
+      <div class="card">
+        <ul>
+          <li><b>校長</b>　関羽 長谷</li>
+          <li><b>教頭</b>　田中 鞍馬</li>
+        </ul>
+      </div>
+      <div class="card">
+        <ul>
+          <li>佐藤 大路</li>
+          <li>鈴木 基治</li>
+          <li>後免 名菜</li>
+          <li>城山 伏見</li>
+          <li>片山 都加留</li>
+          <li>清水木 洋一</li>
+          <li>金画 星井</li>
+          <li>人参 人人</li>
+          <li>雄介 高雄</li>
+          <li>珍子 運戸</li>
+          <li>塵 貸須</li>
+          <li>田所 浩二</li>
+          <li>岡田 本町</li>
+          <li>北山 くいな</li>
+          <li>三条 京阪</li>
+          <li>河原 町烏丸</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="history">
+    <h3>学校歴史（沿革）</h3>
+    <ul class="timeline">
+      <li>1947　創立</li>
+      <li>1950　初代校長が笑いすぎにより死亡</li>
+      <li>1972　生徒520名が校内トイレで遊んだため退学</li>
+      <li>1999　2代目校長が満員電車でイラついて暴れて逮捕</li>
+      <li>2000　初代教頭が降車ボタン連打し退職</li>
+      <li>2005　生徒5名が校舎から脱走</li>
+      <li>2020　寮設立</li>
+      <li>2021　3代目校長が無事定年退職</li>
+      <li>2022　4代目校長が田所浩二教授に倒され退職</li>
+      <li>2023　2代目教頭が定年退職</li>
+      <li>2024　教頭がスクールバスを購入したが5秒で売り払った</li>
+      <li>2025　学校ロゴリニューアル</li>
+    </ul>
+    <p class="small">ーー以上ーーーーーーーーーー</p>
+  </section>
+</main>
+
+<footer class="foot container">
+  <div>© 国際関西京田辺学院大学（仮）</div>
+</footer>
+</body>
+</html>
